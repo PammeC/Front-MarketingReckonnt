@@ -1,0 +1,26 @@
+# Dependencias
+node_modules/
+package-lock.json
+yarn.lock
+
+# Variables de entorno
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+
+# Archivos generados
+.next/
+dist/
+build/
+
+# Archivos de log
+logs/
+*.log
+
+# Archivos temporales
+.temp/
+tmp/
